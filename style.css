@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+   background: linear-gradient(rgba(26, 26, 26, 0.7),rgba(20, 20, 20, 0.7)),url(./images/background.jpg) no-repeat center center ;
+   background-size: cover;
+   height: 600px;
+   overflow: hidden;
+}
+.logo{
+    position: relative;
+    left: 30px;
+    cursor: pointer;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: 40px;
+    gap: 40px;
+    list-style: none;
+    color: whitesmoke;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+li{
+    position: relative;
+    top: -50px;
+}
+li:hover{
+    cursor: pointer;
+    color: orange;
+    font-size: 18px;
+    text-shadow: 4px 4px 5px rgb(207, 169, 100);
+}
+.home{
+   color: orange;
+   font-size: 17px;
+   text-shadow:  4px 4px 5px rgb(207, 169, 100);
+}
+li span{
+    color: whitesmoke;
+    background-color: orange;
+    font-size: 12px;
+    padding: 5px;
+    border-radius: 5px;
+    border:  2px solid orange;
+    position: relative;
+    left: 240px;
+} 
+li span:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+li input{
+     position: relative;
+    left: 43px;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 10px;
+    color: orange;
+    border: 2px solid orange;
+}  
+/* Navbar code end */
+
+.herosection{
+    position: relative;
+    left: 40px;
+    top: 30px;
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: 38px;
+    color: whitesmoke;
+    line-height: 1.4;
+    margin-top: 30px;
+}
+b{
+    color: orange;
+    font-family: 55px;
+}
+p{
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+button{
+    background-color: orange;
+    text-transform: uppercase;
+    border: none;
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    margin-top: 30px;
+   transition: width 4s;
+    
+}
+button:hover{
+   background-color: rgb(216, 145, 12);
+   cursor: pointer;
+   width: 125px;
+}
+/* herosection code end */
+
+/* Form code start */
+
+.form{
+    height: 400px;
+    width: 280px;
+    background-color: black;
+     display: flex;
+    justify-content: center;
+   margin-left: 900px;
+   margin-top: -290px;
+   border-top: 2px solid orange;
+   border-radius: 10px;
+    position: absolute;
+   animation-name: color;
+   animation-duration: 5s;
+  animation-iteration-count: infinite;
+
+}
+@keyframes color {
+  0%{
+    border-top: 5px solid orange;
+  }
+  25%{
+    border-right: 5px solid orange;
+  
+  }
+  50%{
+    border-bottom: 5px solid orange;
+  
+  }
+  75%{
+    border-left: 5px solid orange;
+  }
+   100%{
+    border-top: 5px solid orange;
+ 
+  }
+
+}
+.login{
+    background-color: whitesmoke;
+    border-radius: 5px;
+    height: 30px;
+    width: 230px;
+    text-align: center;
+   margin-top: 20px;
+   cursor: pointer;
+   
+}
+h3{
+   color: rgb(216, 145, 12);
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 16px;
+   padding: 6px;
+}
+
+.form input{
+    background-color: transparent;
+    height: 30px;
+    width: 230px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid orange;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    margin-top: 30px;
+    letter-spacing: 2px;
+    color: whitesmoke;
+    cursor: pointer;
+}
+.form input:hover{
+  transform: scale(1.1);
+}
+
+.login1{
+   background-color: orange;
+    border-radius: 5px;
+    height: 30px;
+    width: 230px;
+    text-align: center;
+   margin-top: 30px;
+}
+.login1:hover{
+    background-color: rgb(216, 145, 12);
+   cursor: pointer;
+}
+
+.login1 h3{
+    color: black;
+}
+.para{
+    color: rgb(177, 176, 176);
+    text-align: center;
+}
+.para a{
+    text-decoration: none;
+    color: blue;
+}
+
+.logos{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+.one{
+  border-radius: 50%;
+  background-color: rgb(217, 215, 215);
+  padding: 6px;
+}
+.one:hover{
+    cursor: pointer;
+   background-color: rgb(216, 145, 12);
+  transform: scale(1.2);
+}
+
+.two{
+  border-radius: 50%;
+  background-color: rgb(217, 215, 215);
+  padding: 6px;
+}
+.two:hover{
+    cursor: pointer;
+   background-color: rgb(216, 145, 12);
+   transform: scale(1.2);
+}
+
+.three{
+  border-radius: 50%;
+  background-color: rgb(217, 215, 215);
+  padding: 6px;
+}
+.three:hover{
+    cursor: pointer;
+   background-color: rgb(216, 145, 12);
+   transform: scale(1.2);
+}
+
+.four{
+  border-radius: 50%;
+  background-color: rgb(217, 215, 215);
+  padding: 6px;
+}
+.four:hover{
+    cursor: pointer;
+   background-color: rgb(216, 145, 12);
+    transform: scale(1.2);
+}
